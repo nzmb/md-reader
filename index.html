@@ -8,7 +8,7 @@
 
   <meta
     name="description"
-    content="Privacy Policy for MD Reader, a Chrome extension for reading local Markdown files."
+    content="Privacy Policy for MD Reader, a Chrome extension for reading local and online Markdown files."
   />
 
   <style>
@@ -354,123 +354,55 @@
           Privacy Policy for MD Reader
         </h1>
 
-        <p class="lead">
-          MD Reader is a Chrome extension designed to display local
-          Markdown files in a clean and readable Reader Mode.
-        </p>
+        <p class="lead">MD Reader displays local and online Markdown documents in Chrome. It processes text, links, code, images and diagrams in the browser.</p>
 
-        <div class="summary">
-          <strong>Privacy first.</strong>
+        <div class="summary"><strong>Privacy first.</strong> The developer receives no documents or reading activity from the extension. There are no accounts, analytics or advertisements.</div>
 
-          MD Reader does not collect, transmit, sell, or share your
-          personal data or the contents of your Markdown files.
-        </div>
+        <h2>Access to files and sites</h2>
 
-        <h2>Data Collection</h2>
+        <p>If you enable file access, MD Reader checks local file addresses to identify .md and .markdown files. It reads supported documents to display them. When you open the toolbar menu, the extension reads the current tab address to offer the appropriate action. It can render the selected raw document or open a public GitHub file in its raw view.</p>
 
-        <p>
-          MD Reader does not collect personal information, browsing
-          history, authentication information, financial information,
-          location information, or other user data.
-        </p>
+        <p>If you allow automatic opening for a site, a local script checks the content type and, where needed, the URL path on that site. The permission covers the selected protocol and host across ports. You can turn it off in the toolbar menu or revoke site access in Chrome.</p>
 
-        <p>
-          The extension does not send Markdown file contents or browsing
-          activity to the developer, external servers, analytics
-          platforms, advertising networks, or third-party services.
-        </p>
+        <h2>Chrome permissions</h2>
 
-        <h2>Local Markdown Files</h2>
+        <p>MD Reader uses <code>activeTab</code> for temporary access when you invoke the extension, <code>scripting</code> to apply the bundled reader and register site detection, and <code>storage</code> for local settings and reading positions. File access and automatic opening on individual sites are controlled separately.</p>
 
-        <p>
-          Markdown files with extensions such as
-          <code>.md</code> and <code>.markdown</code>
-          are processed locally inside your browser.
-        </p>
+        <h2>Reading activity and storage</h2>
 
-        <p>
-          File contents are used only to render the document in MD Reader
-          and remain on your device.
-        </p>
+        <p>Chrome local extension storage holds your selected sites, display and print preferences, sidebar state and diagram preference. To resume reading, MD Reader saves the scroll position under a hash of the document address. This hash is a document identifier. MD Reader does not save the full document text or a separate log of clicks or keystrokes in this storage.</p>
 
-        <h2>Local Storage</h2>
+        <p>Settings and reading positions persist until changed or the extension is removed. Reset defaults restores reading preferences. It does not erase reading positions or revoke site access. Uninstalling clears the extension’s local storage.</p>
 
-        <p>
-          MD Reader may use Chrome's local storage functionality to save
-          user interface preferences, including:
-        </p>
+        <h2>Connections to other services</h2>
 
-        <ul>
-          <li>selected light or dark theme;</li>
-          <li>sidebar state;</li>
-          <li>reading position for previously opened Markdown files.</li>
-        </ul>
+        <p>Opening an online file, following a link or choosing GitHub Raw contacts the destination service. Images addressed to the document’s own origin can load automatically. For images addressed to a different origin, the reader displays a load button. Servers may redirect requests elsewhere. Image hosts can receive the requested address, your IP address and any credentials Chrome sends with the request. HTTP connections are unencrypted. Use HTTPS for private documents and images.</p>
 
-        <p>
-          These preferences remain stored locally in the browser and are
-          not transmitted to the developer or third parties.
-        </p>
+        <p>Where supported, Mermaid diagrams are rendered locally using bundled code. The extension does not send diagram text to a rendering service.</p>
 
-        <h2>Remote Code and External Services</h2>
+        <h2>Copies and exports</h2>
 
-        <p>
-          MD Reader does not use remote executable code.
-        </p>
+        <p>Copy actions write selected content or links to your clipboard. A standalone HTML export may read local images from the document folder or its subfolders and request loaded web images again without credentials. Opening a linked HTML export can contact image hosts automatically. Exported files and copied links may include document text, local paths or private URL parameters. Review them before sharing. Files you save remain under your control after uninstalling the extension.</p>
 
-        <p>
-          Application code and required JavaScript libraries are packaged
-          directly with the extension.
-        </p>
+        <h2>Limited use</h2>
 
-        <p>
-          MD Reader does not use analytics services, advertising
-          services, tracking technologies, or external APIs to process
-          Markdown documents.
-        </p>
+        <p>MD Reader’s use and transfer of user data, including information received through Google APIs, comply with the Chrome Web Store User Data Policy and its <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use">Limited Use requirements</a>. Data is used only to provide the reading and export features described here. The developer does not sell user data or use it for advertising, profiling, credit decisions or lending.</p>
 
-        <h2>Data Sharing</h2>
+        <h2>Contact</h2>
 
-        <p>
-          MD Reader does not sell or transfer user data to third parties.
-        </p>
-
-        <p>
-          User information is not used for advertising, profiling,
-          creditworthiness decisions, lending purposes, or any purpose
-          unrelated to the extension's single purpose.
-        </p>
-
-        <h2>Permissions</h2>
-
-        <p>
-          MD Reader requests only permissions necessary to provide its
-          Markdown reading functionality.
-        </p>
-
-        <p>
-          The <code>storage</code> permission is used only to store local
-          user preferences and reading state.
-        </p>
-
-        <h2>Changes to This Policy</h2>
-
-        <p>
-          If MD Reader's functionality or data practices change in the
-          future, this Privacy Policy will be updated before those changes
-          are released.
-        </p>
+        <p>For privacy questions, use the developer contact on the <a href="https://chromewebstore.google.com/detail/md-reader/hkkgniaggdjglembfbofbaklijidafln">MD Reader listing</a>.</p>
 
         <div class="divider"></div>
 
         <p>
           <strong>Last updated:</strong>
-          September 10, 2026
+          December 29, 2026
         </p>
 
       </article>
 
       <footer class="footer">
-        MD Reader · Markdown should look like a document, not source code.
+        MD Reader — Markdown Viewer
       </footer>
 
     </div>
